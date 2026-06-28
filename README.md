@@ -1,3 +1,3 @@
 # MOn premier projet Git
 
-J'apprends Git.
+Aujourd'hui, j'apprends Git.
